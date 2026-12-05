@@ -35,6 +35,13 @@
       margin-top: 4px;
     }
 
+    /* 広告表示用ラッパー */
+    .ad-space {
+      margin: 20px auto;
+      text-align: center;
+      min-height: 50px;
+    }
+
     /* 入口（ゲート）画面 */
     .gate-card {
       background: #ffffff;
@@ -63,16 +70,7 @@
     .gate-card p {
       font-size: 0.9rem;
       color: #4b5563;
-    }
-
-    .ad-area {
-      margin: 20px auto;
-      text-align: center;
-    }
-    .ad-label {
-      font-size: 0.7rem;
-      color: #9ca3af;
-      margin-bottom: 6px;
+      margin-bottom: 16px;
     }
 
     .btn-primary {
@@ -164,11 +162,11 @@
         <h2>番外編2を先行公開中！</h2>
         <p>X（旧Twitter）での通常投稿に先駆けてお読みいただけます。</p>
 
-        <div class="ad-area">
-          <div class="ad-label">スポンサーリンク</div>
-          <!-- ▼ ここに忍者AdMaxの全自動広告タグを貼り付け ▼ -->
-          <script async src="https://adm.shinobi.jp/st/auto.js" data-admax-id="6588a5ddce4a3c16b51e7b04efb68501"></script>
-          <!-- ▲ ここまで ▲ -->
+        <!-- 広告表示エリア -->
+        <div class="ad-space">
+          <!-- admax -->
+          <script src="https://adm.shinobi.jp/s/86a00516d04774746ba94315409ec12c"></script>
+          <!-- admax -->
         </div>
 
         <button class="btn-primary" onclick="openComic()">番外編2を読み始める</button>
