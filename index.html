@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MINE! 番外編1｜X先行公開</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
+      background-color: #f8f9fa;
+      color: #222222;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    header {
+      text-align: center;
+      padding: 16px 0;
+      border-bottom: 1px solid #e5e7eb;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #111111;
+      letter-spacing: 0.04em;
+    }
+    header p {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-top: 4px;
+    }
+
+    /* 入口（ゲート）画面 */
+    .gate-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .gate-badge {
+      display: inline-block;
+      background: #eff6ff;
+      color: #1d9bf0;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .gate-card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #111111;
+      margin-bottom: 6px;
+    }
+    .gate-card p {
+      font-size: 0.9rem;
+      color: #4b5563;
+    }
+
+    .ad-area {
+      margin: 20px auto;
+      text-align: center;
+    }
+    .ad-label {
+      font-size: 0.7rem;
+      color: #9ca3af;
+      margin-bottom: 6px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      width: 100%;
+      max-width: 320px;
+      padding: 15px 24px;
+      margin-top: 8px;
+      background: #111111;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1rem;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+    }
+    .btn-primary:hover {
+      background: #333333;
+    }
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    /* 1枚絵漫画エリア（初期は非表示） */
+    #comic-section { display: none; }
+    .comic-frame {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      margin-bottom: 20px;
+    }
+    .comic-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* 読了後エリア */
+    .after-read {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      text-align: center;
+      padding: 24px 16px;
+      margin-bottom: 32px;
+    }
+    .after-read p {
+      font-size: 0.95rem;
+      color: #374151;
+      font-weight: 500;
+    }
+    .btn-x {
+      display: inline-block;
+      padding: 12px 28px;
+      background: #0f1419;
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      margin-top: 14px;
+      transition: opacity 0.2s;
+    }
+    .btn-x:hover { opacity: 0.85; }
+
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding: 20px 0;
+      border-top: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>MINE!</h1>
+      <p>番外編1・X先行公開ページ</p>
+    </header>
+
+    <!-- ① 入口（ゲート）画面 -->
+    <section id="gate-section">
+      <div class="gate-card">
+        <span class="gate-badge">X 先行公開</span>
+        <h2>番外編1を先行公開中！</h2>
+        <p>X（旧Twitter）での通常投稿に先駆けてお読みいただけます。</p>
+
+        <div class="ad-area">
+          <div class="ad-label">スポンサーリンク</div>
+          <!-- ▼ ここに忍者AdMaxの全自動広告タグを貼り付け ▼ -->
+
+          <!-- ▲ ここまで ▲ -->
+        </div>
+
+        <button class="btn-primary" onclick="openComic()">番外編1を読み始める</button>
+      </div>
+    </section>
+
+    <!-- ② 漫画本編画面（1枚絵表示） -->
+    <section id="comic-section">
+      <div class="comic-frame">
+        <!-- 実際の画像ファイル名に合わせてください（例: mine-bangai1.png） -->
+        <img src="mine-bangai1.png" alt="MINE! 番外編1" />
+      </div>
+
+      <div class="after-read">
+        <p>最後までお読みいただきありがとうございます！</p>
+        <a class="btn-x" href="https://x.com/intent/tweet?text=MINE!%20番外編1読んだ！" target="_blank" rel="noopener">
+          Xで感想をポストする
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 MINE!</p>
+    </footer>
+  </div>
+
+  <script>
+    function openComic() {
+      document.getElementById("gate-section").style.display = "none";
+      document.getElementById("comic-section").style.display = "block";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
